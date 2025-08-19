@@ -1,4 +1,4 @@
+import pydub
 import tkinter
-import pydub
-import pydub
+import pygame
 import simpleaudio
